@@ -1,0 +1,6 @@
+.env
+*.db
+integration_status.json
+.venv/
+__pycache__/
+tessdata/
